@@ -1,0 +1,1 @@
+export const jwTokens = require('./token.cy.json');
